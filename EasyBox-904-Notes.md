@@ -39,6 +39,11 @@ Also the network is always switched on, to support boot over tftp per default.
 
 A prebuilt one can be found [here](https://mega.nz/#!bA1gADqB!TtTdK3ePNdRjYnCfmM4an4JLbbucFJ2KvEe3U3cnTvo).
 
+### Boot Image
+Yes it's possible to change even the boot animation of the device, thanks to squarewf's effort. 
+Just grab and follow the information from there: [squarewf/easybox904-bootanimation
+](https://github.com/squarewf/easybox904-bootanimation).
+
 ### Stock-Rootfs from sdcard
 The uboot environment variables has to be modified in the following way, assuming the rootfs is of type `ext2` and is stored at `sda1`.
 
